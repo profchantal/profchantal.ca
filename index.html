@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <title>Accueil | ProfChantal.ca</title>
-    <link rel="stylesheet" href="style.css?v=20">
+    <link rel="stylesheet" href="style.css?v=21">
 </head>
 <body>
     <header class="site-header">
@@ -42,8 +42,9 @@
                         <a href="pages/ressources.html" class="btn btn-secondary">Ressources</a>
                     </p>
                 </div>
-                <div class="hero-visual hero-book-showcase" aria-label="Couverture du livre Amélioration continue des services">
-                    <img src="assets/images/amelioration-continue-des-services.jpg?v=20" alt="Couverture du livre Amélioration continue des services">
+                <div class="hero-visual hero-book-showcase" aria-label="Découvrir le nouvel ouvrage SÉRÉVA">
+                    <a href="pages/livres.html#sereva"><img src="assets/images/sereva-presentation.jpg" alt="Visuel de présentation de Concevoir des interventions, des services et des programmes de qualité"></a>
+                    <div class="hero-book-caption"><strong>À découvrir : le système SÉRÉVA</strong><a href="downloads/sereva/SEREVA_Extrait_de_lecture_V232_web.pdf" class="btn btn-primary">Lire l’extrait gratuit</a></div>
                 </div>
             </div>
         </section>
@@ -88,8 +89,16 @@
 
         <section class="featured-books container">
             <h2>Mes ouvrages</h2>
-            <p class="section-intro">Quatre ouvrages sont présentés sur le site, dont les deux livres harmonisés sur l’amélioration continue des services et le Lean Six Sigma.</p>
+            <p class="section-intro">Découvrez mes cinq ouvrages consacrés à la conception, à l’évaluation, aux indicateurs, à l’amélioration continue et à l’expérience vécue par les personnes.</p>
             <div class="books-preview">
+                <article class="book-preview">
+                    <div class="book-preview-cover">
+                        <img src="assets/images/sereva-presentation.jpg" alt="Visuel de présentation de SÉRÉVA" loading="lazy">
+                    </div>
+                    <h3>Concevoir des interventions, des services et des programmes de qualité</h3>
+                    <p class="book-preview-tagline">Le système SÉRÉVA. Fondements et démarche d’élaboration.</p>
+                    <a href="pages/livres.html#sereva" class="btn btn-secondary">Lire plus</a>
+                </article>
                 <article class="book-preview">
                     <div class="book-preview-cover">
                         <img src="assets/images/amelioration-continue-des-services.jpg?v=20" alt="Amélioration continue des services" loading="lazy">
@@ -205,6 +214,24 @@
       "image": "https://www.profchantal.ca/assets/images/les-clients-qui-se-taisent.jpg",
       "offers": { "@type": "Offer", "url": "https://www.amazon.ca/dp/2982528967", "availability": "https://schema.org/InStock" }
     }
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "Concevoir des interventions, des services et des programmes de qualité",
+  "alternateName": "Le système SÉRÉVA. Fondements et démarche d’élaboration",
+  "author": {
+    "@type": "Person",
+    "name": "Chantal Bouchard"
+  },
+  "description": "Une démarche de conception fondée sur SÉRÉVA et le Modèle synergique des qualités évolutives (MSQE).",
+  "inLanguage": "fr",
+  "isbn": "978-2-9825438-1-2",
+  "numberOfPages": 293,
+  "url": "https://www.profchantal.ca/pages/livres.html#sereva",
+  "image": "https://www.profchantal.ca/assets/images/sereva-presentation.jpg"
+}
     </script>
 </body>
 </html>

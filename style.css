@@ -693,3 +693,11 @@ hr {
         margin-top: 0.5rem;
     }
 }
+
+/* SÉRÉVA : mise en avant du nouvel ouvrage et accès aux instruments. */
+.hero-book-caption { display: grid; gap: .8rem; margin-top: 1rem; text-align: center; }
+.hero-book-caption .btn { width: 100%; }
+.sereva-details { margin: .8rem 0 1.6rem; }
+.sereva-details summary { cursor: pointer; font-weight: 700; color: var(--navy); padding: .7rem 0; }
+.sereva-details .download-list { margin-top: .8rem; }
+#sereva { scroll-margin-top: 95px; }
