@@ -8,8 +8,11 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <title>Accueil | ProfChantal.ca</title>
     <link rel="stylesheet" href="style.css?v=21">
+    <link rel="stylesheet" href="assets/css/compagnon-v103.css">
+    <link rel="stylesheet" href="assets/css/hybride-v43.css">
 </head>
 <body>
+    <a class="v43-skip" href="#contenu-principal">Aller au contenu principal</a>
     <header class="site-header">
         <div class="container header-inner">
             <a href="index.html" class="brand" aria-label="Accueil ProfChantal.ca">
@@ -24,28 +27,137 @@
                 <a href="pages/apropos.html" class="nav-link">À propos</a>
                 <a href="pages/livres.html" class="nav-link">Livres</a>
                 <a href="pages/ressources.html" class="nav-link">Ressources</a>
-                <a href="pages/publications.html" class="nav-link">Publications</a>
+                <a href="pages/publications.html" class="nav-link">Recherche et publications</a>
                 <a href="pages/contact.html" class="nav-link">Contact</a>
             </nav>
         </div>
     </header>
 
-    <main>
+    <main id="contenu-principal" tabindex="-1">
         <section class="hero banner-hero">
             <div class="container hero-content">
                 <div class="hero-text">
+                    <p class="v46-affiliation">Université Laval</p>
                     <h1>Chantal Bouchard</h1>
-                    <h2>Professeure • Auteure • Chercheure</h2>
-                    <p>Spécialisée en qualité des services, des programmes et des processus, en évaluation, en amélioration et en optimisation des processus. Découvrez mes ouvrages, publications et ressources téléchargeables pour les professionnels, les gestionnaires et les étudiants.</p>
+                    <p class="v46-role">Professeure · Auteure · Chercheure</p>
+                    <p class="v47-positionnement">Conception et évaluation de la qualité vécue des parcours de service</p>
+                    <p>Mes travaux portent sur la conception, la mesure, l’évaluation et l’amélioration de la qualité des services, des programmes et des processus, avec une attention particulière à l’expérience vécue des consommateurs et des usagers. Je partage des ouvrages, publications et ressources pour les professionnels, gestionnaires et étudiants.</p>
                     <p class="hero-cta">
                         <a href="pages/livres.html" class="btn btn-primary">Mes ouvrages</a>
                         <a href="pages/ressources.html" class="btn btn-secondary">Ressources</a>
+                        <a href="pages/apropos.html" class="v46-profile-link">À propos de moi</a>
                     </p>
                 </div>
-                <div class="hero-visual hero-book-showcase" aria-label="Découvrir le nouvel ouvrage SÉRÉVA">
-                    <a href="pages/livres.html#sereva"><img src="assets/images/sereva-presentation.jpg" alt="Visuel de présentation de Concevoir des interventions, des services et des programmes de qualité"></a>
-                    <div class="hero-book-caption"><strong>À découvrir : le système SÉRÉVA</strong><a href="downloads/sereva/SEREVA_Extrait_de_lecture_V232_web.pdf" class="btn btn-primary">Lire l’extrait gratuit</a></div>
+                <figure class="v46-portrait">
+                    <img src="assets/images/portrait-chantal-bouchard.webp" alt="Portrait professionnel de Chantal Bouchard" width="1536" height="2048" fetchpriority="high">
+                    <figcaption>Chantal Bouchard, professeure à l’Université Laval</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="v46-volets container" aria-labelledby="v43-acces">
+            <div class="v46-section-heading">
+                <h2 id="v43-acces">Enseigner, rechercher et transmettre</h2>
+                <p>Quatre façons d’explorer mes travaux et mes ressources.</p>
+            </div>
+            <nav class="v46-axes" aria-label="Les quatre volets de mon activité">
+                <a href="pages/ressources-manuel-lean-six-sigma.html">
+                    <span class="v46-axis-no" aria-hidden="true">01</span><strong>Enseignement</strong>
+                    <span>Ressources d’apprentissage et exercices. Accédez aux 27 ressources du manuel et aux gabarits.</span><span class="v46-axis-link">Apprendre par la pratique <span aria-hidden="true">→</span></span>
+                </a>
+                <a href="pages/publications.html">
+                    <span class="v46-axis-no" aria-hidden="true">02</span><strong>Recherche</strong>
+                    <span>Quatre axes de recherche, modèles, publications et travaux en développement.</span><span class="v46-axis-link">Explorer mes travaux <span aria-hidden="true">→</span></span>
+                </a>
+                <a href="pages/livres.html">
+                    <span class="v46-axis-no" aria-hidden="true">03</span><strong>Ouvrages</strong>
+                    <span>Sept ouvrages sur la qualité, la conception, les indicateurs et l’amélioration continue.</span><span class="v46-axis-link">Découvrir les ouvrages <span aria-hidden="true">→</span></span>
+                </a>
+                <a href="pages/fiches-lean-six-sigma.html">
+                    <span class="v46-axis-no" aria-hidden="true">04</span><strong>Transfert des connaissances</strong>
+                    <span>Outils pratiques et fiches pour soutenir les décisions. Explorez les 42 fiches Lean Six Sigma.</span><span class="v46-axis-link">Choisir un outil <span aria-hidden="true">→</span></span>
+                </a>
+            </nav>
+        </section>
+
+        <section class="v47-architecture container" aria-labelledby="v47-architecture-heading">
+            <div class="v47-architecture-panel">
+                <p class="section-kicker">Mon approche scientifique</p>
+                <h2 id="v47-architecture-heading">De la qualité des services à la qualité vécue</h2>
+                <p class="v47-architecture-intro">Un fil conducteur relie mes travaux sur le jugement évaluatif, l’expérience des personnes et la conception de services. Ces contributions se complètent sans constituer un nouveau modèle unifié.</p>
+                <div class="v47-flow">
+                    <a href="pages/publications.html#axe-qualite"><span class="v47-step" aria-hidden="true">01</span><strong>Comprendre la qualité</strong><span>MSQE / 9Q3P</span></a>
+                    <a href="pages/publications.html#axe-experience"><span class="v47-step" aria-hidden="true">02</span><strong>Comprendre les parcours vécus</strong><span>Efforts, obstacles, silences et protection</span></a>
+                    <a href="pages/publications.html#axe-conception"><span class="v47-step" aria-hidden="true">03</span><strong>Concevoir les services</strong><span>SÉRÉVA</span></a>
+                    <a href="pages/publications.html#axe-mesure"><span class="v47-step" aria-hidden="true">04</span><strong>Mesurer et évaluer</strong><span>Indicateurs et META (en développement)</span></a>
+                    <a href="pages/collection-lean-six-sigma.html"><span class="v47-step" aria-hidden="true">05</span><strong>Améliorer les services</strong><span>Lean Six Sigma</span></a>
                 </div>
+                <p class="v47-see-research"><a href="pages/publications.html#axes-recherche">Explorer mes quatre axes de recherche <span aria-hidden="true">→</span></a></p>
+            </div>
+        </section>
+
+        <section class="v46-a-decouvrir container" aria-labelledby="v46-sereva">
+            <div class="v46-feature">
+                <a class="v46-feature-image" href="pages/livres.html#sereva"><img src="assets/images/sereva-presentation.jpg" alt="Visuel de présentation de Concevoir des interventions, des services et des programmes de qualité"></a>
+                <div class="v46-feature-text">
+                    <p class="section-kicker">À découvrir</p>
+                    <h2 id="v46-sereva">Le système SÉRÉVA</h2>
+                    <p>Concevoir des interventions, des services et des programmes de qualité.</p>
+                    <a href="downloads/sereva/SEREVA_Extrait_de_lecture_V232_web.pdf" class="btn btn-primary">Lire l’extrait gratuit</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-books container">
+            <h2>Mes ouvrages</h2>
+            <p class="section-intro">Découvrez mes sept ouvrages consacrés à la conception, à l’évaluation, aux indicateurs, à l’amélioration continue et à l’expérience vécue par les personnes.</p>
+            <div class="v23-collection-link"><a href="pages/collection-lean-six-sigma.html" class="btn btn-primary">Découvrir la collection Lean Six Sigma</a></div>
+            <div class="books-preview">
+                <article class="book-preview">
+                    <div class="book-preview-cover">
+                        <img src="assets/images/sereva-presentation.jpg" alt="Visuel de présentation de SÉRÉVA" loading="lazy">
+                    </div>
+                    <h3>Concevoir des interventions, des services et des programmes de qualité</h3>
+                    <p class="book-preview-tagline">Le système SÉRÉVA. Fondements et démarche d’élaboration.</p>
+                    <a href="pages/livres.html#sereva" class="btn btn-secondary">Lire plus</a>
+                </article>
+                <article class="book-preview">
+                    <div class="book-preview-cover">
+                        <img src="assets/images/maitre-lss-v270.jpg" alt="Amélioration continue des services" loading="lazy">
+                    </div>
+                    <h3>Amélioration continue des services</h3>
+                    <p class="book-preview-tagline">Outils, méthodes et applications.</p>
+                    <a href="pages/livres.html#amelioration" class="btn btn-secondary">Lire plus</a>
+                </article>
+
+                <article class="book-preview">
+                    <div class="book-preview-cover">
+                        <img src="assets/images/compagnon-lss-v104.jpg" alt="Livre compagnon : La boîte à outils Lean Six Sigma" loading="lazy">
+                    </div>
+                    <h3>La boîte à outils Lean Six Sigma</h3>
+                    <p class="book-preview-tagline">42 fiches pratiques pour conduire une démarche DMAIC.</p>
+                    <a href="pages/livres.html#livre-compagnon" class="btn btn-secondary">Lire plus</a>
+                </article>
+
+                <article class="book-preview"><div class="book-preview-cover"><img src="assets/images/manuel-lss-v334.jpg" alt="Manuel d’apprentissage et exercices DMAIC" loading="lazy"></div><h3>Apprendre le Lean Six Sigma dans les services</h3><p class="book-preview-tagline">Manuel d’apprentissage et exercices DMAIC</p><p class="v23-status">Disponible sur Amazon.ca (vérifié le 6 décembre 2026)</p><a href="pages/manuel-apprentissage-lean-six-sigma.html" class="btn btn-secondary">Découvrir</a></article>
+                <article class="book-preview"><div class="book-preview-cover"><img src="assets/images/solutionnaire-lss-v334.jpg" alt="Solutionnaire des exercices DMAIC" loading="lazy"></div><h3>Apprendre le Lean Six Sigma dans les services</h3><p class="book-preview-tagline">Solutionnaire des exercices DMAIC</p><p class="v23-status">Disponible sur Amazon.ca (vérifié le 8 décembre 2026)</p><a href="pages/solutionnaire-lean-six-sigma.html" class="btn btn-secondary">Découvrir</a></article>
+                <article class="book-preview">
+                    <div class="book-preview-cover">
+                        <img src="assets/images/construire-des-indicateurs-utiles.jpg" alt="Construire des indicateurs utiles" loading="lazy">
+                    </div>
+                    <h3>Construire des indicateurs utiles</h3>
+                    <p class="book-preview-tagline">Avant de calculer un indicateur, savoir quoi mesurer.</p>
+                    <a href="pages/livres.html#indicateurs" class="btn btn-secondary">Lire plus</a>
+                </article>
+
+                <article class="book-preview">
+                    <div class="book-preview-cover">
+                        <img src="assets/images/les-clients-qui-se-taisent.jpg" alt="Les clients qui se taisent" loading="lazy">
+                    </div>
+                    <h3>Les clients qui se taisent</h3>
+                    <p class="book-preview-tagline">Comprendre les plaintes, les silences et les départs invisibles.</p>
+                    <a href="pages/livres.html#clients" class="btn btn-secondary">Lire plus</a>
+                </article>
             </div>
         </section>
 
@@ -87,56 +199,6 @@
             </div>
         </section>
 
-        <section class="featured-books container">
-            <h2>Mes ouvrages</h2>
-            <p class="section-intro">Découvrez mes cinq ouvrages consacrés à la conception, à l’évaluation, aux indicateurs, à l’amélioration continue et à l’expérience vécue par les personnes.</p>
-            <div class="books-preview">
-                <article class="book-preview">
-                    <div class="book-preview-cover">
-                        <img src="assets/images/sereva-presentation.jpg" alt="Visuel de présentation de SÉRÉVA" loading="lazy">
-                    </div>
-                    <h3>Concevoir des interventions, des services et des programmes de qualité</h3>
-                    <p class="book-preview-tagline">Le système SÉRÉVA. Fondements et démarche d’élaboration.</p>
-                    <a href="pages/livres.html#sereva" class="btn btn-secondary">Lire plus</a>
-                </article>
-                <article class="book-preview">
-                    <div class="book-preview-cover">
-                        <img src="assets/images/amelioration-continue-des-services.jpg?v=20" alt="Amélioration continue des services" loading="lazy">
-                    </div>
-                    <h3>Amélioration continue des services</h3>
-                    <p class="book-preview-tagline">Outils, méthodes et applications.</p>
-                    <a href="pages/livres.html#amelioration" class="btn btn-secondary">Lire plus</a>
-                </article>
-
-                <article class="book-preview">
-                    <div class="book-preview-cover">
-                        <img src="assets/images/livre-compagnon-boite-outils-lean-six-sigma.jpg?v=20" alt="Livre compagnon : La boîte à outils Lean Six Sigma" loading="lazy">
-                    </div>
-                    <h3>La boîte à outils Lean Six Sigma</h3>
-                    <p class="book-preview-tagline">42 fiches pratiques pour conduire une démarche DMAIC.</p>
-                    <a href="pages/livres.html#livre-compagnon" class="btn btn-secondary">Lire plus</a>
-                </article>
-
-                <article class="book-preview">
-                    <div class="book-preview-cover">
-                        <img src="assets/images/construire-des-indicateurs-utiles.jpg" alt="Construire des indicateurs utiles" loading="lazy">
-                    </div>
-                    <h3>Construire des indicateurs utiles</h3>
-                    <p class="book-preview-tagline">Avant de calculer un indicateur, savoir quoi mesurer.</p>
-                    <a href="pages/livres.html#indicateurs" class="btn btn-secondary">Lire plus</a>
-                </article>
-
-                <article class="book-preview">
-                    <div class="book-preview-cover">
-                        <img src="assets/images/les-clients-qui-se-taisent.jpg" alt="Les clients qui se taisent" loading="lazy">
-                    </div>
-                    <h3>Les clients qui se taisent</h3>
-                    <p class="book-preview-tagline">Comprendre les plaintes, les silences et les départs invisibles.</p>
-                    <a href="pages/livres.html#clients" class="btn btn-secondary">Lire plus</a>
-                </article>
-            </div>
-        </section>
-
         <section class="cta-section container">
             <div class="cta-content">
                 <h2>Ressources complémentaires</h2>
@@ -165,7 +227,7 @@
       "inLanguage": "fr",
       "isbn": "978-2-9825289-8-7",
       "url": "https://www.profchantal.ca/pages/livres.html#amelioration",
-      "image": "https://www.profchantal.ca/assets/images/amelioration-continue-des-services.jpg",
+      "image": "https://www.profchantal.ca/assets/images/maitre-lss-v270.jpg",
       "offers": { "@type": "Offer", "url": "https://www.amazon.ca/-/fr/dp/2982528983", "availability": "https://schema.org/InStock" }
     }
     </script>
@@ -183,7 +245,7 @@
       "inLanguage": "fr",
       "isbn": "978-2-9825438-0-5",
       "url": "https://www.profchantal.ca/pages/livres.html#livre-compagnon",
-      "image": "https://www.profchantal.ca/assets/images/livre-compagnon-boite-outils-lean-six-sigma.jpg",
+      "image": "https://www.profchantal.ca/assets/images/compagnon-lss-v104.jpg",
       "offers": { "@type": "Offer", "url": "https://www.amazon.ca/-/fr/dp/298254380X", "availability": "https://schema.org/InStock" }
     }
     </script>
@@ -231,6 +293,43 @@
   "numberOfPages": 293,
   "url": "https://www.profchantal.ca/pages/livres.html#sereva",
   "image": "https://www.profchantal.ca/assets/images/sereva-presentation.jpg"
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "Apprendre le Lean Six Sigma dans les services : Manuel d’apprentissage et exercices DMAIC",
+  "author": {
+    "@type": "Person",
+    "name": "Chantal Bouchard"
+  },
+  "isbn": "978-2-9825438-3-6",
+  "inLanguage": "fr",
+  "description": "Comprendre le parcours d’amélioration, apprendre à appliquer les outils et interpréter les résultats. Le manuel propose des exemples commentés, des exercices, des bilans de phase, un aiguilleur et un cas intégrateur Hôtel Alt. Les activités permettent de développer progressivement l’autonomie, en choisissant les outils selon la situation.",
+  "url": "https://www.profchantal.ca/pages/manuel-apprentissage-lean-six-sigma.html",
+  "numberOfPages": 590,
+  "bookFormat": "https://schema.org/Paperback",
+  "bookEdition": "Édition 2026"
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "Apprendre le Lean Six Sigma dans les services : Solutionnaire des exercices DMAIC",
+  "author": {
+    "@type": "Person",
+    "name": "Chantal Bouchard"
+  },
+  "isbn": "978-2-9825438-4-3",
+  "inLanguage": "fr",
+  "description": "Le complément du manuel rassemble les corrigés des exercices DMAIC et du cas intégrateur. Il permet de vérifier le raisonnement après avoir travaillé les énoncés, données et activités du manuel. Les codes F01 à F42 facilitent le repérage.",
+  "url": "https://www.profchantal.ca/pages/solutionnaire-lean-six-sigma.html",
+  "numberOfPages": 106,
+  "bookFormat": "https://schema.org/Paperback",
+  "bookEdition": "Édition 2026",
+  "image": "https://www.profchantal.ca/assets/images/solutionnaire-lss-v334.jpg"
 }
     </script>
 </body>

@@ -6,10 +6,14 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-    <title>Publications | ProfChantal.ca</title>
+    <title>Recherche et publications | ProfChantal.ca</title>
     <link rel="stylesheet" href="../style.css?v=16">
+    <link rel="stylesheet" href="../assets/css/navigation-v32.css">
+    <link rel="stylesheet" href="../assets/css/hierarchie-v40.css">
+    <link rel="stylesheet" href="../assets/css/hybride-v43.css">
 </head>
 <body>
+    <a class="v43-skip" href="#contenu-principal">Aller au contenu principal</a>
     <header class="site-header">
         <div class="container header-inner">
             <a href="../index.html" class="brand" aria-label="Accueil ProfChantal.ca">
@@ -24,24 +28,80 @@
                 <a href="apropos.html" class="nav-link">À propos</a>
                 <a href="livres.html" class="nav-link">Livres</a>
                 <a href="ressources.html" class="nav-link">Ressources</a>
-                <a href="publications.html" class="nav-link active">Publications</a>
+                <a href="publications.html" class="nav-link active" aria-current="page">Recherche et publications</a>
                 <a href="contact.html" class="nav-link">Contact</a>
             </nav>
         </div>
     </header>
 
-    <main>
+    <main id="contenu-principal" tabindex="-1">
         <section class="page-intro">
-            <h2>Publications et productions</h2>
+            <h1 class="v40-from-h2">Recherche et publications</h1>
+            <p>Mon orientation scientifique relie la qualité des services, le jugement évaluatif, les sciences de la consommation et la conception des parcours vécus. Elle vise à comprendre les écarts entre le service voulu, rendu et perçu ainsi que les conditions qui favorisent l’autonomie et la protection des personnes.</p>
             <p>Cette page présente une sélection de publications scientifiques, rapports, outils de transfert des connaissances, productions pédagogiques et activités de diffusion.</p>
         </section>
 
-        <section class="content-section">
-            <h3>Réflexions professionnelles</h3>
-            <p>Je partage aussi des réflexions sur la qualité des services, les indicateurs, l’expérience client, les plaintes, les processus et les décisions organisationnelles.</p>
-            <p><a href="https://www.linkedin.com/in/chantal-bouchard-qualite/" target="_blank" rel="noopener noreferrer" class="text-link-strong">Voir mes publications sur LinkedIn</a></p>
+        <nav class="container v32-reader-nav" aria-label="Ouvrages, ressources et références">
+            <p><strong>Explorer la recherche, les publications et les ressources</strong></p>
+            <ul><li><a href="#axes-recherche">Quatre axes de recherche</a></li><li><a href="#articles-scientifiques">Articles publiés</a></li><li><a href="#travaux-en-cours">Travaux en développement</a></li><li><a href="livres.html">Ouvrages</a></li><li><a href="ressources.html">Ressources et dépôts associés</a></li><li><a href="reperes-bibliographiques.html">Repères bibliographiques</a></li></ul>
+        </nav>
+        <section class="container v47-recherche" aria-labelledby="axes-recherche">
+            <p class="section-kicker">Orientation scientifique</p>
+            <h2 id="axes-recherche">Quatre axes de recherche complémentaires</h2>
+            <p class="v47-recherche-intro">Cette structuration rend visibles les liens entre mes contributions existantes et les chantiers en cours. Elle ne présume pas de la validation scientifique des instruments en développement.</p>
+            <div class="v47-research-grid">
+                <article id="axe-qualite" class="v47-research-card">
+                    <span class="v47-step" aria-hidden="true">01</span>
+                    <h3>Fondements de la qualité</h3>
+                    <p>Développer le jugement évaluatif et comprendre les qualités d’un service selon les points de vue du voulu, du rendu et du perçu.</p>
+                    <p class="v47-contributions"><strong>Contributions :</strong> Modèle synergique des qualités évolutives (MSQE / 9Q3P) et travaux scientifiques sur la mesure et la qualité.</p>
+                    <a href="#articles-scientifiques">Consulter les articles publiés</a>
+                </article>
+                <article id="axe-experience" class="v47-research-card">
+                    <span class="v47-step" aria-hidden="true">02</span>
+                    <h3>Expérience et vulnérabilité dans les parcours</h3>
+                    <p>Étudier les efforts, les obstacles, les silences et les phénomènes qui échappent aux dispositifs habituels de mesure. Examiner les conditions favorisant l’autonomie et la protection des personnes.</p>
+                    <p class="v47-contributions"><strong>Contributions :</strong> <em>Les clients qui se taisent</em>, travaux sur le travail invisible et projet META (en développement).</p>
+                    <a href="les-clients-qui-se-taisent.html">Découvrir l’ouvrage publié</a>
+                    <a href="#meta-en-developpement">Comprendre le projet META</a>
+                </article>
+                <article id="axe-conception" class="v47-research-card">
+                    <span class="v47-step" aria-hidden="true">03</span>
+                    <h3>Conception des services centrés sur les personnes</h3>
+                    <p>Traduire les besoins en réponses organisationnelles pertinentes, cohérentes et évaluables. Comprendre la continuité des parcours humains et numériques.</p>
+                    <p class="v47-contributions"><strong>Contributions :</strong> système SÉRÉVA et travaux sur la stratégie numérique et l’expérience client.</p>
+                    <a href="sereva.html">Découvrir SÉRÉVA</a>
+                </article>
+                <article id="axe-mesure" class="v47-research-card">
+                    <span class="v47-step" aria-hidden="true">04</span>
+                    <h3>Mesure, évaluation et amélioration</h3>
+                    <p>Rendre les phénomènes observables, construire des indicateurs utiles, développer des instruments appropriés et soutenir l’amélioration des processus.</p>
+                    <p class="v47-contributions"><strong>Contributions :</strong> MSQE, indicateurs, Lean Six Sigma et développement de META.</p>
+                    <a href="construire-des-indicateurs-utiles.html">Découvrir les indicateurs</a>
+                    <a href="collection-lean-six-sigma.html">Explorer Lean Six Sigma</a>
+                </article>
+            </div>
+        </section>
+        <section class="container v47-travaux" aria-labelledby="travaux-en-cours">
+            <h2 id="travaux-en-cours">Travaux en développement</h2>
+            <p>Ces projets ne sont pas présentés comme publications achevées. Leur diffusion et leur validation suivent les étapes propres à chaque chantier.</p>
+            <div class="v47-work-grid">
+                <article class="v47-work-card" id="meta-en-developpement">
+                    <p class="v47-status">Instrument en développement</p>
+                    <h3>META : protection vécue des consommateurs</h3>
+                    <p>Développement d’une grille d’analyse de la protection vécue dans les environnements numériques. Elle vise à explorer les conditions dans lesquelles les consommateurs peuvent comprendre, décider, refuser, modifier ou contester un choix. La validation indépendante et empirique reste à réaliser.</p>
+                </article>
+                <article class="v47-work-card">
+                    <p class="v47-status">Ouvrages en préparation</p>
+                    <h3>Comprendre les parcours du point de vue des personnes</h3>
+                    <p><em>Le travail invisible des parcours de service</em> et <em>Du côté du client. Stratégie numérique et expérience client</em> approfondissent les charges de parcours et l’expérience vécue. Ces ouvrages sont en développement et ne figurent pas dans le catalogue des livres publiés.</p>
+                </article>
+            </div>
+        </section>
 
-            <h3>Articles scientifiques publiés</h3>
+        <section class="content-section">
+
+            <h2 class="v40-from-h3" id="articles-scientifiques">Articles scientifiques publiés</h2>
             <ul>
                 <li>Bouchard, C. & Hamel, M.-C. (2023). <em>The extent to which the recommendations issued after the periodic evaluation of university programs are targeted, specific, measurable and unequivocal: An exploratory analysis.</em> Evaluation and Program Planning, 101.</li>
                 <li>Bouchard, C. & Jean, O. (2016). <em>Tracer methodology: an appropriate tool for assessing compliance with accreditation standards?</em> International Journal of Health Planning and Management.</li>
@@ -50,15 +110,16 @@
                 <li>Bouchard, C. & Plante, J. (2002). <em>La qualité : mieux la définir pour mieux la mesurer.</em> Les Cahiers du Service de pédagogie expérimentale, 11-12.</li>
             </ul>
 
-            <h3>Articles en développement ou soumis</h3>
+            <h2 class="v40-from-h3" id="manuscrits-en-travail">Manuscrits en développement ou soumis</h2>
+            <p>Les titres ci-dessous correspondent à des travaux, et non à des articles dont la publication est confirmée.</p>
             <ul>
-                <li>Beyond Performance Indicators: The Synergistic Model of Evolving Qualities and the Architecture of Evaluative Judgment.</li>
+                <li>Beyond Performance Indicators: The Synergistic Model of Evolving Qualities and the Architecture of Evaluative Judgment. <span class="v47-inline-status">Manuscrit en remaniement pour une nouvelle soumission.</span></li>
                 <li>The Importance, Difficulty and Priority of Accounting for Contextual Factors at the Planning Stage of a Quality Improvement Program.</li>
                 <li>Quality Improvement Program Developers' Perceptions of Key Contextual Factors.</li>
                 <li>Développement et validation d'un outil d'évaluation des compétences en Lean Leadership des gestionnaires intermédiaires.</li>
             </ul>
 
-            <h3>Rapports, guides et outils</h3>
+            <h2 class="v40-from-h3">Rapports, guides et outils</h2>
             <ul>
                 <li>Modèle synergique d'évaluation de la qualité des services, des programmes et des interventions.</li>
                 <li>Guide d'élaboration d'indicateurs de la qualité des services.</li>
@@ -70,7 +131,7 @@
                 <li>Work Climate Diagnostic Tool.</li>
             </ul>
 
-            <h3>Productions pédagogiques</h3>
+            <h2 class="v40-from-h3">Productions pédagogiques</h2>
             <ul>
                 <li>Lean Six Sigma : Comprendre, appliquer, transformer.</li>
                 <li>Cahiers d'exercices liés à la démarche DMAIC.</li>
@@ -78,7 +139,7 @@
                 <li>Outil d'évaluation terminale pour la certification verte Lean Six Sigma.</li>
             </ul>
 
-            <h3>Études de cas</h3>
+            <h2 class="v40-from-h3">Études de cas</h2>
             <ul>
                 <li>Processus de traitement des plaintes.</li>
                 <li>Processus d'embauche au gouvernement du Québec.</li>
@@ -87,7 +148,11 @@
                 <li>Exercices appliqués en amélioration continue et qualité des services.</li>
             </ul>
 
-            <h3>Communications et transfert des connaissances</h3>
+            <h2 class="v40-from-h3">Réflexions professionnelles</h2>
+            <p>Je partage aussi des réflexions sur la qualité des services, les indicateurs, l’expérience client, les plaintes, les processus et les décisions organisationnelles.</p>
+            <p><a href="https://www.linkedin.com/in/chantal-bouchard-qualite/" target="_blank" rel="noopener noreferrer" class="text-link-strong">Voir mes publications sur LinkedIn</a></p>
+
+            <h2 class="v40-from-h3">Communications et transfert des connaissances</h2>
             <p>Conférences, colloques, symposiums et activités de transfert réalisés auprès de communautés scientifiques, professionnelles et organisationnelles.</p>
         </section>
     </main>
