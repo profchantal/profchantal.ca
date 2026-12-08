@@ -1,0 +1,46 @@
+/* V23 préproduction : composants isolés, conservation des styles V22 */
+.v23-status { font-weight: 600; font-size: .88rem; color: var(--navy-medium); }
+.v23-collection-link { margin-top: 1rem; margin-bottom: 1.25rem; }
+.v23-detail { display: grid; grid-template-columns: minmax(180px, 320px) 1fr; gap: 2rem; align-items: start; padding: 1.5rem 0 2rem; }
+.v23-detail-cover { padding: 1rem; background: var(--surface-soft); border-radius: var(--radius); }
+.v23-detail-cover img, .v23-draft-cover img { display: block; width: 100%; max-width: 290px; height: auto; margin-inline: auto; box-shadow: 0 10px 24px #0002; }
+.v23-detail h2 { font-size: 1.35rem; margin-top: 1.25rem; }
+.v23-draft-cover { display: grid; grid-template-columns: minmax(120px, 210px) 1fr; align-items: start; gap: 1.5rem; }
+.v23-provisional { border: 2px solid var(--gold); }
+.v23-fiches-list { list-style: none; padding-left: 0; }
+.v23-fiches-list li { display: grid; grid-template-columns: 3.5rem 1fr auto; gap: .75rem; border-bottom: 1px solid var(--border); padding: .6rem 0; align-items: baseline; }
+.v23-fiches-list small { color: var(--muted); }
+@media(max-width: 650px) {
+ .v23-detail, .v23-draft-cover { grid-template-columns: 1fr; }
+ .v23-fiches-list li { grid-template-columns: 3rem 1fr; gap: .3rem; }
+ .v23-fiches-list small { grid-column: 2; }
+ .book-cover-placeholder img, .book-preview-cover img { max-width: 100%; height: auto; }
+}
+
+
+/* V24 : notices et répertoire; styles limités à ces pages. */
+.v24-notice { max-width: 1000px; }
+.v24-notice h2 { margin-top: 1.2rem; font-size: 1.35rem; }
+.v24-notice h2:first-child { margin-top: 0; }
+.v24-prudence { background: var(--surface-soft); border-left: 4px solid var(--gold); padding: 1rem 1.2rem; margin: 1.2rem 0; border-radius: 8px; }
+.v24-prudence p { margin-bottom: 0; }
+.v24-book-references { display: grid; gap: 1rem; }
+.v24-book-references div { min-width: 0; }
+.v24-book-references dt { font-weight: 700; margin-bottom: .25rem; }
+.v24-book-references dd { margin-left: 0; overflow-wrap: anywhere; }
+.v24-index-summary { display: block; margin-top: .25rem; font-weight: 400; }
+.v24-filter { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: .65rem 1rem; align-items: center; margin: 1.25rem 0; padding: 1.25rem; background: var(--surface-soft); border: 1px solid var(--border); border-radius: 16px; }
+.v24-filter label { font-weight: 600; }
+.v24-filter input, .v24-filter select { min-width: 0; width: 100%; font: inherit; color: var(--navy); padding: .7rem; border: 1px solid var(--border); border-radius: 8px; background: white; }
+.v24-filter [role="status"] { margin: 0; }
+.v24-phase-nav { display: flex; gap: .6rem 1rem; flex-wrap: wrap; margin: 1.5rem 0; font-weight: 600; }
+.v24-fiche-group { scroll-margin-top: 100px; }
+.v24-fiche-group .v23-fiches-list li { grid-template-columns: 3.5rem minmax(0,1fr) minmax(0,11rem); }
+.v24-fiche-group .v23-fiches-list li > * { min-width: 0; overflow-wrap: anywhere; }
+.v24-filter[hidden], .v24-fiche-group[hidden], .v24-fiche-group li[hidden], #fiche-vide[hidden] { display: none !important; }
+.v24-notice a:focus-visible, .v24-filter :focus-visible, .v24-fiche-group a:focus-visible, .v24-phase-nav a:focus-visible { outline: 3px solid #0b6584; outline-offset: 3px; }
+@media (max-width: 650px) {
+ .v24-filter { grid-template-columns: minmax(0,1fr); padding: 1rem; }
+ .v24-fiche-group .v23-fiches-list li { grid-template-columns: 3rem minmax(0,1fr); }
+ .v24-fiche-group .v23-fiches-list li > small { grid-column: 2; }
+}
